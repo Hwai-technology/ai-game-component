@@ -14,7 +14,8 @@
     "core/**/*.ts",
     "components/**/*.ts",
     "cli/**/*.ts",
-    "examples/**/*.ts"
+    "examples/**/*.ts",
+    "scripts/**/*.ts"
   ],
   "exclude": [
     "node_modules",
